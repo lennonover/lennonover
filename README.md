@@ -63,12 +63,11 @@ agent-fin-core/
   </picture>
 </p>
 
-<!-- 如果本仓库改名为 lennonover，请把下面两行 URL 中的 walei 同步改为 lennonover -->
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lennonover/walei/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/lennonover/walei/output/github-snake.svg" />
-    <img alt="GitHub Contribution Grid Snake Animation" src="https://raw.githubusercontent.com/lennonover/walei/output/github-snake.svg" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lennonover/lennonover/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/lennonover/lennonover/output/github-snake.svg" />
+    <img alt="GitHub Contribution Grid Snake Animation" src="https://raw.githubusercontent.com/lennonover/lennonover/output/github-snake.svg" width="100%" />
   </picture>
 </p>
 
