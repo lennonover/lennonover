@@ -11,7 +11,7 @@
 > **揣歪** · AI Agent / AI 全栈工程师 · 上海
 > 把 Agent 做成可治理的生产系统，并用 AI Native 链路交付真实金融业务。
 >
-> 🔍 最近在做：[**Meerkat**](https://github.com/lennonover/Meerkat) — 给 Agent 打分，并且告诉你这个分可不可信。
+> 🔍 最近在做：[**Meerkat**](https://github.com/lennonover/Meerkat) — Agent Eval 的可信度层：确定性评测 + 判分器自审。
 >
 > 📝 博客：[chuaiwai.vercel.app](https://chuaiwai.vercel.app/) · 💻 GitHub：[@lennonover](https://github.com/lennonover)
 
@@ -21,7 +21,7 @@
 
 | Project | Focus | Stack |
 | :--- | :--- | :--- |
-| [**`Meerkat`**](https://github.com/lennonover/Meerkat) | 给 Agent 打分，并且告诉你这个分可不可信：消费执行录像（JSONL 事件流），按事前契约做确定性验证；`unsupported` 与事件缺口绝不静默通过，语义判定单独审计、不混入头条数字 | `TypeScript` · `pnpm` · `CLI` |
+| [**`Meerkat`**](https://github.com/lennonover/Meerkat) | 面向 Agent 行为的确定性 Eval：消费 JSONL 执行事件流，按事前契约评测 action / failure / claim / cost 四维；审计判分器自身误差（假通过 / 假误杀 / 偏差方向），输出误差校准区间而非单点成功率 | `TypeScript` · `pnpm` · `CLI` |
 | **资金对账处理 Agent** | 生产级资金问题分析 Agent：流式调用 → Tool Call 解析 → 调用前校验 → 工具执行 → 结果回注；Schema / 权限 / 策略三层校验与预算、幂等、熔断置于 LLM 外部，高风险操作强制人工审批 | `Java` · `Spring Boot` · `LLM` |
 | **企业知识图谱与智能检索** | 前置 LLM 意图路由 + BM25 / 向量 / RRF 融合；文档级导航循环精读，答案可溯源到文件，消除全路并行 Top-K 的 25s 超时 | `RAG` · `KAG` · `Graph` |
 | **AI Native 全栈研发链路** | Research–Planning–Compounding 工作流；规格 → 实现 → 回归验收，hooks 强制验证与记忆写回，AI 辅助交付占比 96%–99% | `Claude Code` · `Codex` · `React` |
