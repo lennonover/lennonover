@@ -11,7 +11,8 @@
 > **揣歪** · AI Agent / AI 全栈工程师 · 上海
 > 把 Agent 做成可治理的生产系统，并用 AI Native 链路交付真实金融业务。
 >
-> 🔍 最近在做：[**Meerkat**](https://github.com/lennonover/Meerkat) — Agent Eval 的可信度层：确定性评测 + 判分器自审。
+> 🔍 最近在做：[**Oryx**](https://github.com/lennonover/Oryx) — Agent 沙箱与团队控制面：三阶段容器隔离、凭据分离、租约与断点续跑。
+> 🔬 同期推进：[**Meerkat**](https://github.com/lennonover/Meerkat) — Agent Eval 的可信度层：确定性评测 + 判分器自审。
 >
 > 📝 博客：[chuaiwai.vercel.app](https://chuaiwai.vercel.app/) · 💻 GitHub：[@lennonover](https://github.com/lennonover)
 
@@ -21,6 +22,7 @@
 
 | Project | Focus | Stack |
 | :--- | :--- | :--- |
+| [**`Oryx`**](https://github.com/lennonover/Oryx) | AI Coding Agent 的隔离执行基座与团队控制面：build / agent / push 三阶段一次性 Docker 沙箱，凭据与出口白名单分离；SQLite 队列 + 会话租约 / fencing + checkpoint 续跑，结果以 PR 交回人类 | `TypeScript` · `Docker` · `pnpm` |
 | [**`Meerkat`**](https://github.com/lennonover/Meerkat) | 面向 Agent 行为的确定性 Eval：消费 JSONL 执行事件流，按事前契约评测 action / failure / claim / cost 四维；审计判分器自身误差（假通过 / 假误杀 / 偏差方向），输出误差校准区间而非单点成功率 | `TypeScript` · `pnpm` · `CLI` |
 | **资金对账处理 Agent** | 生产级资金问题分析 Agent：流式调用 → Tool Call 解析 → 调用前校验 → 工具执行 → 结果回注；Schema / 权限 / 策略三层校验与预算、幂等、熔断置于 LLM 外部，高风险操作强制人工审批 | `Java` · `Spring Boot` · `LLM` |
 | **企业知识图谱与智能检索** | 前置 LLM 意图路由 + BM25 / 向量 / RRF 融合；文档级导航循环精读，答案可溯源到文件，消除全路并行 Top-K 的 25s 超时 | `RAG` · `KAG` · `Graph` |
@@ -33,6 +35,7 @@
 
 ```text
 lennonover/
+├─ [▶] Oryx · Agent Sandbox & Control Plane ── 三阶段隔离 · 租约/fencing · 断点续跑
 ├─ [▶] Meerkat · Agent Eval Trust Layer   ── 事件流 · 确定性契约 · 判分器自审
 ├─ [✓] Tool Contract & Governance        ── Schema / 权限 / 预算 / 幂等 / 熔断 / 审批
 ├─ [✓] Knowledge Retrieval (RAG + KAG)   ── 意图路由 · BM25+向量+RRF · 文档级精读
@@ -54,6 +57,7 @@ lennonover/
 ![Redis](https://img.shields.io/badge/Redis-1e293b?style=flat-square&logo=redis&logoColor=DC382D)
 ![Kafka](https://img.shields.io/badge/Kafka-1e293b?style=flat-square&logo=apachekafka&logoColor=231F20)
 ![Docker](https://img.shields.io/badge/Docker-1e293b?style=flat-square&logo=docker&logoColor=2496ED)
+![SQLite](https://img.shields.io/badge/SQLite-1e293b?style=flat-square&logo=sqlite&logoColor=003B57)
 ![Claude Code](https://img.shields.io/badge/Claude%20Code-1e293b?style=flat-square&logo=claude&logoColor=D97757)
 
 ---
